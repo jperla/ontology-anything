@@ -168,7 +168,7 @@ Ollama, vLLM, LM Studio and llama.cpp need no API key. Run one on your own machi
 |---|---|---|
 | `openai_compatible` | the server's `/v1/chat/completions` | you run vLLM, LM Studio, llama.cpp or a gateway, or want the simplest Ollama setup |
 | `ollama` | Ollama's native `/api/chat` | you want `num_ctx`, `keep_alive` and `think`, which the `/v1` endpoint cannot set, or a local System One `decision_model` for relation checks |
-| `trustedrouter` | [TrustedRouter](https://trustedrouter.com/?utm_source=ontology-anything), a hosted gateway | you want hosted models without OpenRouter; not local, and needs `TRUSTEDROUTER_API_KEY` |
+| `trustedrouter` | [TrustedRouter](https://trustedrouter.com/), a hosted gateway | you want hosted models without OpenRouter; not local, and needs `TRUSTEDROUTER_API_KEY` |
 
 ```toml
 [[providers]]

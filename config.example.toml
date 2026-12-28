@@ -69,7 +69,7 @@ base_backoff_ms = 200
 # think = false
 #
 # TrustedRouter, a hosted gateway: documents leave the machine, and a key is needed
-# (https://trustedrouter.com/console/api-keys?utm_source=ontology-anything).
+# (https://trustedrouter.com/console/api-keys).
 # [[providers]]
 # name = "trustedrouter"
 # kind = "trustedrouter"               # base_url defaults to https://api.trustedrouter.com/v1
